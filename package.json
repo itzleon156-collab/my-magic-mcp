@@ -1,0 +1,8 @@
+{
+  "name": "my-magic-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "npx @21st-dev/magic@latest --transport sse --port $PORT"
+  }
+}
